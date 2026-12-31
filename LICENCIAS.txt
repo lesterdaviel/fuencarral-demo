@@ -6,6 +6,10 @@ Datos
 - Terreno y ortofoto: Instituto Geográfico Nacional, CC BY 4.0 scne.es.
 - Comercios, cruces y horarios: (c) colaboradores de OpenStreetMap, ODbL 1.0. https://www.openstreetmap.org/copyright
 - Texturas: Poly Haven y ambientCG, CC0.
+- Fotografía del Museo de Historia: «Portada (Museo de Historia de Madrid)», de CarlosVdeHabsburgo, 3 de noviembre de 2023, CC BY-SA 4.0.
+  https://commons.wikimedia.org/wiki/File:Portada_(Museo_de_Historia_de_Madrid).jpg
+  https://creativecommons.org/licenses/by-sa/4.0/deed.es
+  Cambios: separada en tres capas con profundidad en parte estimada, zonas ocultas rellenadas difuminando lo de alrededor, reducida, recortada por los bordes al mostrarla, dos rostros difuminados y sin metadatos. Los archivos photos/F165-* se ofrecen con esa misma licencia.
 Los nombres comerciales pertenecen a sus titulares. Se citan para describir la calle; no hay relación con ellos.
 
 Programas

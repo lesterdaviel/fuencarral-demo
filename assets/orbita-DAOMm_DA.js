@@ -1,0 +1,1 @@
+import"./modulepreload-polyfill-BnyTyFZV.js";import{t}from"./orbit-CQWfmkpO.js";var e=new URLSearchParams(location.search).get(`angulo`);t(e===null?150:+e||0).then(t=>t.show(),()=>{});
